@@ -1,0 +1,44 @@
+/* theme.css */
+:root{
+    --brand-primary:#00a66a;
+    --brand-accent:#2ec4b6;
+    --brand-dark:#0d1b12;
+  
+    --brand-bg:#ffffff;
+    --surface:#ffffff;
+    --surface-alt:#f4fffa;
+    --border:#e7ecea;
+  
+    --text:#121614;
+    --muted:#6b7a75;
+    --price:#0d7d55;
+  
+    --chip-bg:#f0f7f4;
+    --chip-border:#dbe6e1;
+  
+    --radius:16px;
+    --gap:clamp(12px,1.6vw,22px);
+    --maxw:1240px;
+    --shadow:0 12px 30px rgba(0,0,0,.08);
+  
+    --header-bg:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,255,255,.86));
+    --footer-bg:#0d1b12;
+    --footer-text:#e6efe9;
+    --button-text:#0f1d16;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --brand-bg:#0a0f0d;
+      --surface:#121814;
+      --surface-alt:#0f1613;
+      --border:rgba(255,255,255,.10);
+      --text:#e7eee9;
+      --muted:#9cb3a9;
+      --header-bg:linear-gradient(180deg,rgba(12,20,16,.92),rgba(12,20,16,.78));
+      --footer-bg:#07100b;
+      --footer-text:#d7e5de;
+      --chip-bg:#0f1713;
+      --chip-border:rgba(255,255,255,.08);
+    }
+  }
+  
